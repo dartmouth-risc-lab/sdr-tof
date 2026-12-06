@@ -43,7 +43,8 @@
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">SDR-ToF: Million Optical Depth Samples per Second Using Software-Defined Radio</h1>            <div class="is-size-5 publication-authors"><span class="author-block affil-1"><a href="https://ram-bhaskara.github.io/" target="_blank">Ramchander Bhaskara<sup>†</sup></a></span>, <span class="author-block affil-1"><a href="https://dhawal.xyz/" target="_blank">Dhawal Sirikonda<sup>†</sup></a></span>, <span class="author-block affil-2"><a href="https://omkarv23.github.io/" target="_blank">Omkar Vengurlekar<sup>†</sup></a></span></div>
+            <h1 class="title is-1 publication-title">SDR-ToF: Million Optical Depth Samples per Second Using Software-Defined Radio</h1>
+            <div class="is-size-4 publication-venue" style="margin: 0.25rem auto 1rem;">ACM Transactions on Graphics (SIGGRAPH Asia 2026)</div>            <div class="is-size-5 publication-authors"><span class="author-block affil-1"><a href="https://ram-bhaskara.github.io/" target="_blank">Ramchander Bhaskara<sup>†</sup></a></span>, <span class="author-block affil-1"><a href="https://dhawal.xyz/" target="_blank">Dhawal Sirikonda<sup>†</sup></a></span>, <span class="author-block affil-2"><a href="https://omkarv23.github.io/" target="_blank">Omkar Vengurlekar<sup>†</sup></a></span></div>
 <div class="is-size-5 publication-authors"><span class="author-block affil-1"><a href="https://juhyeonkim.netlify.app/" target="_blank">Juhyeon Kim</a></span>, <span class="author-block affil-1"><a href="https://scholar.google.com/citations?user=G7BiskQAAAAJ&hl=en" target="_blank">Joseph Lazarro</a></span></div>
 <div class="is-size-5 publication-authors"><span class="author-block affil-2"><a href="https://sites.google.com/asu.edu/imaging-lyceum" target="_blank">Suren Jayasuriya</a></span>, <span class="author-block affil-1"><a href="https://risclab-dartmouth.org/people/adithya-pediredla/" target="_blank">Adithya Pediredla</a></span></div>            <div class="is-size-5 publication-authors">
               <div class="author-block">
@@ -53,7 +54,6 @@
             </div>            <div class="publication-links">
               <span class="link-block"><a href="static/pdfs/paper.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span></a></span>
               <span class="link-block"><a href="https://github.com/dartmouth-risc-lab/MHz-depth-sensing" target="_blank" class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="fab fa-github"></i></span><span>Code</span></a></span>
-              <span class="link-block"><a href="static/pdfs/suppl.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Supplementary PDF</span></a></span>
               <span class="link-block"><a href="#Results" class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-chart-bar"></i></span><span>Results</span></a></span>
               <span class="link-block"><a href="#supplementary-video" class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-play-circle"></i></span><span>Supplementary Video</span></a></span>              <span class="link-block">
                 <a href="#BibTeX" class="external-link button is-normal is-rounded is-dark">
@@ -61,13 +61,24 @@
                   <span>Citation</span>
                 </a>
               </span>
-            </div>            <p class="acceptance-tag" style="background-image: linear-gradient(90deg, #1F673C 0%, #8C1D40 100%);">
-              <strong>Accepted to SIGGRAPH Asia 2026 (ACM ToG)</strong>
-            </p>          </div>
+            </div>                      </div>
         </div>
       </div>
     </div>
-  </section>  <!-- Teaser -->
+  </section>  <!-- Demo video -->
+  <section class="section" id="demo-video">
+    <div class="container is-max-desktop has-text-centered">
+      <h2 class="title is-3">Demo: Listening Through a Vacuum</h2>
+      <div class="content">
+        <video controls playsinline preload="metadata" poster="static/videos/vacuum_demo_poster.jpg" style="width:100%; border-radius:6px;">
+          <source src="static/videos/vacuum_demo.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p class="has-text-justified">A speaker plays music first in open air and then sealed inside a vacuum chamber. With no air to carry the sound, the microphone recording drops by about 28&nbsp;dB, while SDR-ToF still recovers the music optically from the depth vibrations of the speaker diaphragm. Turn on sound to compare.</p>
+      </div>
+    </div>
+  </section>
+  <!-- Teaser -->
   <section class="hero teaser">
     <div class="container is-max-desktop">
       <div class="hero-body">
@@ -77,7 +88,7 @@
         </h4>
       </div>
     </div>
-  </section>  <!-- Abstract -->
+  </section>    <!-- Abstract -->
   <section class="section hero is-light">
     <div class="container is-max-desktop">
       <div class="columns is-centered has-text-centered">
@@ -127,12 +138,7 @@
     </div>
     
   </section>  <!-- Optional Talk Video -->  <!-- Optional Poster -->  
-  <!-- Acknowledgments -->  <!-- BibTeX -->
-  <div class="container is-max-desktop content">
-    <h2 class="title is-3">Acknowledgments</h2>
-    <p>This work was supported by the NSF under grants CCF-2403122, CCF-2326904, and CCF-2326905. GPU support for this research was partially provided by ASU Research Computing through the Sol supercomputer SOL. We thank Prof. Timothy Pierson, Cesar Arguello, and Ravindra Mangar for their support with the software-defined radio and USRP hardware, and Prof. Eric Fossum and Prof. Jifeng Liu for their help with optics and electronics.
-We used large language models for copyediting and paraphrasing during manuscript preparation.</p>
-  </div>
+  <!-- BibTeX -->
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <h2 class="title">BibTeX</h2>
@@ -148,28 +154,6 @@ doi = {10.1145/3842565}
 }
 </code></pre>
     </div>
-  </section>  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="columns is-centered">
-        <div class="column is-8">
-          <div class="content">
-            <p>
-              This page was built using the
-              <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>,
-              adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-              You are free to borrow the source code — please link back in the footer.
-              Licensed under
-              <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">
-                Creative Commons Attribution-ShareAlike 4.0 International License
-              </a>.
-              <br/>
-              The fonts are borrowed from <a href="https://github.com/dartmouth-risc-lab/conf-fonts" target="_blank">online sources</a>.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </footer>
+  </section>
 </body>
 </html>
