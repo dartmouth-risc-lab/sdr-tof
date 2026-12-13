@@ -137,7 +137,33 @@
       </div>
     </div>
     
-  </section>  <!-- Optional Talk Video -->  <!-- Optional Poster -->  
+  </section>  <!-- Optional Talk Video -->  <!-- Optional Poster -->
+  <!-- Slides (SIGGRAPH Asia 2026 talk) -->
+  <section class="section" id="slides">
+    <div class="container is-max-desktop has-text-centered">
+      <h2 class="title is-3">Slides</h2>
+      <a class="slides-tile" href="https://github.com/ram-bhaskara/sdr-tof/releases/download/siggraph-asia-2026-slides/sdrtof-siggraph26-final.pptx"
+         download aria-label="Download the SIGGRAPH Asia 2026 talk slides (PowerPoint, 204 MB)">
+        <img src="static/images/slides_preview.jpg" alt="First slide of the SDR-ToF SIGGRAPH Asia 2026 talk" loading="lazy" width="1280" height="720">
+        <span class="slides-tile-overlay">
+          <span class="slides-tile-pill"><span class="icon"><i class="fas fa-file-powerpoint"></i></span><span>Download slides (.pptx)</span></span>
+        </span>
+      </a>
+      <p class="slides-tile-caption">SIGGRAPH Asia 2026 talk &middot; PowerPoint (.pptx), 204 MB</p>
+    </div>
+    <style>
+      .slides-tile { position: relative; display: block; max-width: 720px; margin: 0 auto; border-radius: 8px; overflow: hidden;
+                     border: 1px solid #dbdbdb; box-shadow: 0 4px 14px rgba(0,0,0,.10); transition: box-shadow .2s, transform .2s; }
+      .slides-tile img { display: block; width: 100%; height: auto; }
+      .slides-tile-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+                             background: rgba(255,255,255,.55); opacity: 0; transition: opacity .2s; }
+      .slides-tile-pill { display: inline-flex; align-items: center; gap: .5rem; padding: .7rem 1.4rem; border-radius: 9999px;
+                          background: #363636; color: #fff; font-size: 1.15rem; font-weight: 600; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+      .slides-tile:hover, .slides-tile:focus-visible { box-shadow: 0 8px 24px rgba(0,0,0,.18); transform: translateY(-2px); }
+      .slides-tile:hover .slides-tile-overlay, .slides-tile:focus-visible .slides-tile-overlay { opacity: 1; }
+      .slides-tile-caption { margin-top: .75rem; color: #7a7a7a; }
+    </style>
+  </section>
   <!-- BibTeX -->
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
